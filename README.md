@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8FC7,100:9B1B30&height=180&section=header&text=HD&fontSize=72&fontColor=FFFFFF&fontAlignY=45&font=Playfair%20Display" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=9B1B30&height=160&section=header&text=HD&fontSize=72&fontColor=FFC4E1&font=Cinzel&fontAlignY=50" width="100%" alt="HD" /><br><img src="./assets/header-pixel-edge.svg" width="100%" alt="" />
 
 </div>
 
@@ -29,19 +29,6 @@ I'm a Computer Science student interested in software engineering, especially th
 
 </div>
 
-## GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=arissanakaharu&show_icons=true&hide_border=true&bg_color=FFF0F7&title_color=9B1B30&icon_color=FF4F9A&text_color=5A4A5E" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arissanakaharu&layout=compact&hide_border=true&bg_color=FFF0F7&title_color=9B1B30&text_color=5A4A5E" alt="Top languages" />
+<img src="./assets/footer-pixel-edge.svg" width="100%" alt="" /><br><img src="https://capsule-render.vercel.app/api?type=rect&color=9B1B30&height=50&section=footer" width="100%" alt="" />
 
 </div>
-
-## Contact
-
-- Portfolio: [your-portfolio-link](https://your-portfolio-link)
-- Email: your.email@example.com
-- LinkedIn: [your-linkedin](https://www.linkedin.com/in/your-linkedin)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B1B30,100:FF8FC7&height=100&section=footer" width="100%" alt="footer" />
