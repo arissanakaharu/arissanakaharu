@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=9B1B30&height=160&section=header&text=HD&fontSize=72&fontColor=FFC4E1&font=Cinzel&fontAlignY=50" width="100%" alt="HD" /><br><img src="./assets/header-pixel-edge.svg" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=9B1B30&height=160&section=header&text=HD&fontSize=72&fontColor=FFC4E1&font=Cinzel&fontAlignY=50" width="100%" alt="HD" /><br><img src="./header-pixel-edge.svg" width="100%" alt="" />
 
 </div>
 
@@ -29,6 +29,6 @@ I'm a Computer Science student interested in software engineering, especially th
 
 </div>
 
-<img src="./assets/footer-pixel-edge.svg" width="100%" alt="" /><br><img src="https://capsule-render.vercel.app/api?type=rect&color=9B1B30&height=50&section=footer" width="100%" alt="" />
+<img src="./footer-pixel-edge.svg" width="100%" alt="" /><br><img src="https://capsule-render.vercel.app/api?type=rect&color=9B1B30&height=50&section=footer" width="100%" alt="" />
 
 </div>
