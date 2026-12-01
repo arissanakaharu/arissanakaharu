@@ -1,6 +1,4 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=9B1B30&height=160&section=header&text=HD&fontSize=72&fontColor=FFC4E1&font=Cinzel&fontAlignY=50" width="100%" alt="HD" /><br><img src="./header-pixel-edge.svg" width="100%" alt="" />
+<div align="center"> <img src="./header.svg" width="100%" alt="HD" /> </div>
 
 </div>
 
