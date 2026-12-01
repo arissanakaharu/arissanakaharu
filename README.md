@@ -8,7 +8,7 @@ I'm a Computer Science student interested in software engineering, especially th
 
 - **Currently working on:** PetChill (a virtual pet companion for students)
 - **Currently learning:** Docker, local storage with Hive, Next.js and Firebase, anything that related to backends
-- **Ask me about:** project planning, competitions and hackathons, Flutter / FlutterFlow, usability testing (SUS)
+- **Feel free to ask me about:** project planning and competitions!
 
 ## Tech Stack
 
