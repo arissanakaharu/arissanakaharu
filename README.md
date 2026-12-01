@@ -8,8 +8,8 @@
 
 I'm a Computer Science student interested in software engineering, especially the planning side: scoping, user research, and turning ideas into something people can actually use. I take part in hackathons, competitions, and team projects to practice that.
 
-- **Currently working on:** PetChill (a virtual pet companion for students) and a Flutter mood tracker
-- **Currently learning:** Docker, local storage with Hive, Next.js and Firebase
+- **Currently working on:** PetChill (a virtual pet companion for students)
+- **Currently learning:** Docker, local storage with Hive, Next.js and Firebase, anything that related to backends
 - **Ask me about:** project planning, competitions and hackathons, Flutter / FlutterFlow, usability testing (SUS)
 
 ## Tech Stack
